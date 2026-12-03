@@ -61,7 +61,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue conduit �
 
 ## 💡 3. Plan d'éclairage
 
-![Plan d'éclairage](images/plan-eclairage.png)
+![Plan d'éclairage](plan-eclairage.png)
 
 - Spots LED, appliques murales, luminaire multilampe, tubes LED et éclairage de sécurité
 - Commandes : interrupteurs simples, doubles, va-et-vient, boutons-poussoirs (télérupteur) et détecteur de présence, à **120 cm** du sol
@@ -72,7 +72,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue conduit �
 
 ## 🔋 4. Plan des prises de courant et courants faibles
 
-![Plan des prises](images/plan-prises.png)
+![Plan des prises](plan-prises.png)
 
 - Prises 2P+T à **45 cm** du sol, prises étanches à **120 cm**
 - Circuits spécialisés : four / hotte / lave-vaisselle (C-F), lave-linge, réfrigérateur, chauffe-eau (C-H), 2 climatiseurs

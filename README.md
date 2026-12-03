@@ -48,7 +48,7 @@ Sur la base d'une alimentation monophasée 230 V, la puissance retenue conduit �
 
 ## 🔌 2. Schéma unifilaire
 
-![Schéma unifilaire](images/schema-unifilaire.png)
+![Schéma unifilaire](schema-unifilaire.png)
 
 - Arrivée depuis le réseau STEG par câble **2 × 10 mm²**, protégée par un disjoncteur **45 A 2P**
 - Protection différentielle **30 mA** : interrupteurs différentiels **25 A type AC** (circuits éclairage / usages courants) et **40 A type A** (circuits à électronique de puissance)
